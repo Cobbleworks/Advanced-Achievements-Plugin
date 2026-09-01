@@ -1,8 +1,8 @@
 name: AdvancedAchievements
-version: 1.0.1
+version: ${project.version}
 description: Advanced Achievement System for Minecraft
-author: YourName
-website: https://example.com
+author: Cobbleworks
+website: https://github.com/Cobbleworks/Advanced-Achievements-Plugin
 main: com.example.advancedachievements.AdvancedAchievements
 api-version: 1.20
 softdepend: [Vault]

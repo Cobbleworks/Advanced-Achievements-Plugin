@@ -13,7 +13,6 @@ import org.bukkit.Sound;
 import org.bukkit.boss.BarColor;
 import org.bukkit.boss.BarStyle;
 import org.bukkit.boss.BossBar;
-import org.bukkit.entity.EntityType;
 import org.bukkit.entity.Firework;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.meta.FireworkMeta;
@@ -22,6 +21,9 @@ import java.util.*;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 
+/**
+ * Coordinates in-memory progress updates with persistent player achievement data.
+ */
 public class ProgressManager {
     
     private final AdvancedAchievements plugin;
@@ -229,13 +231,13 @@ public class ProgressManager {
         Bukkit.getScheduler().runTask(plugin, () -> {
             for (int i = 0; i < 3; i++) {
                 Bukkit.getScheduler().runTaskLater(plugin, () -> {
-                    Firework firework = (Firework) location.getWorld().spawnEntity(
+                    Firework firework = location.getWorld().spawn(
                         location.clone().add(
                             (Math.random() - 0.5) * 4, 
                             Math.random() * 2, 
                             (Math.random() - 0.5) * 4
-                        ), 
-                        EntityType.FIREWORK
+                        ),
+                        Firework.class
                     );
                     FireworkMeta meta = firework.getFireworkMeta();
                     FireworkEffect effect = FireworkEffect.builder()

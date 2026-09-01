@@ -16,6 +16,9 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 import java.util.logging.Logger;
 
+/**
+ * Initializes achievement definitions, persistence, commands, and event tracking.
+ */
 public class AdvancedAchievements extends JavaPlugin {
     
     private static AdvancedAchievements instance;

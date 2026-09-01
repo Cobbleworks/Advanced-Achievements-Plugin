@@ -11,6 +11,9 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Public facade for querying progress and changing achievement state from other plugins.
+ */
 public class AchievementAPI {
     
     private final AdvancedAchievements plugin;

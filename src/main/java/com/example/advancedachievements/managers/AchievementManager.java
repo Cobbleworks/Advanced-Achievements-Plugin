@@ -13,6 +13,9 @@ import java.io.IOException;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
+/**
+ * Owns the validated achievement definitions loaded from {@code achievements.yml}.
+ */
 public class AchievementManager {
     
     private final AdvancedAchievements plugin;
