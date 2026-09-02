@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="images/plugin-logo.png" alt="Advanced Achievements Plugin" width="200" height="200" />
+  <img src="images/plugin-banner.png" alt="Cobbleworks - Advanced Achievements Plugin banner" width="818" />
 </p>
-<h1 align="center">Advanced Achievements Plugin</h1>
+<h1 align="center">Cobbleworks - Advanced Achievements Plugin</h1>
 <p align="center">
-  <b>Configurable player achievements with persistent progress and claimable rewards.</b>
+  <b>Create configurable milestones for building, exploration, combat, crafting, and more.</b><br>
+  <b>Track progress persistently and reward players through items, experience, money, commands, or titles.</b>
 </p>
 <p align="center">
   <a href="https://github.com/Cobbleworks/Advanced-Achievements-Plugin/releases"><img src="https://img.shields.io/github/v/release/Cobbleworks/Advanced-Achievements-Plugin?include_prereleases&style=flat-square&color=4CAF50" alt="Latest Release"></a>&nbsp;&nbsp;<a href="https://github.com/Cobbleworks/Advanced-Achievements-Plugin/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License"></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Java-17+-orange?style=flat-square" alt="Java Version">&nbsp;&nbsp;<img src="https://img.shields.io/badge/Minecraft-1.20+-green?style=flat-square" alt="Minecraft Version">&nbsp;&nbsp;<img src="https://img.shields.io/badge/Platform-Spigot%2FPaper-yellow?style=flat-square" alt="Platform">
@@ -11,7 +12,7 @@
 
 Advanced Achievements provides 30 starter achievements and a configurable framework for adding more. It tracks 19 kinds of player activity, stores progress in SQLite or MySQL, presents achievements in chat and an inventory GUI, and lets players claim item, experience, economy, command, or title rewards.
 
-### Core Features
+## Core Features
 
 - 30 editable achievement definitions included with the plugin
 - 19 task types covering building, collection, combat, movement, crafting, and play time
@@ -22,7 +23,7 @@ Advanced Achievements provides 30 starter achievements and a configurable framew
 - Guided in-game achievement creation and administrative editing
 - Public Java API and cancellable progress/unlock events
 
-### Supported Platforms
+## Supported Platforms
 
 - Minecraft 1.20 or newer
 - Spigot, Paper, Purpur, or a compatible Bukkit server
@@ -31,17 +32,21 @@ Advanced Achievements provides 30 starter achievements and a configurable framew
 
 ## Table of Contents
 
-1. [Installation](#installation)
-2. [Third-Party Plugins](#third-party-plugins)
-3. [Configuration](#configuration)
-4. [Achievement Definitions](#achievement-definitions)
-5. [Commands](#commands)
-6. [Permissions](#permissions)
-7. [Data and Operations](#data-and-operations)
-8. [Developer API](#developer-api)
-9. [Building From Source](#building-from-source)
-10. [License](#license)
-11. [Screenshots](#screenshots)
+1. [Core Features](#core-features)
+2. [Supported Platforms](#supported-platforms)
+3. [Installation](#installation)
+4. [Third-Party Plugins](#third-party-plugins)
+5. [Configuration](#configuration)
+6. [Achievement Definitions](#achievement-definitions)
+   - [Task Types](#task-types)
+   - [Reward Formats](#reward-formats)
+7. [Commands](#commands)
+8. [Permissions](#permissions)
+9. [Data and Operations](#data-and-operations)
+10. [Developer API](#developer-api)
+11. [Building From Source](#building-from-source)
+12. [License](#license)
+13. [Screenshots](#screenshots)
 
 ## Installation
 
